@@ -2,112 +2,313 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=C8FF2E&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Abdul+Basir+(Abdul+Basir+Dev)+%F0%9F%91%8B;Full-Stack+%26+AI+Developer;MERN+%26+PERN+Stack+%C2%B7+Next.js+%C2%B7+React+Native;Generative+AI+%C2%B7+RAG+%C2%B7+AI+Agents+%C2%B7+LangGraph.js)](https://abdulbasir-portfolio.vercel.app/)
+<a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
+  <img src="./assets/hero-banner.svg" width="100%" alt="Abdul Basir (Abdul Basir Dev) — Full-Stack & AI Developer" />
+</a>
 
-### Abdul Basir (Abdul Basir Dev) — Full-Stack & AI Developer
+<br/><br/>
 
 <p align="center">
   <a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-abdulbasir--portfolio.vercel.app-C8FF2E?style=for-the-badge&labelColor=0A0A0A&logo=vercel&logoColor=C8FF2E" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Live_Site-C8FF2E?style=for-the-badge&labelColor=0A0A0A&logo=vercel&logoColor=C8FF2E" alt="Portfolio"/>
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/abdulbasir1/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0A0A0A&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  &nbsp;
   <a href="mailto:abdulbasir4211@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-abdulbasir4211%40gmail.com-EA4335?style=for-the-badge&labelColor=0A0A0A&logo=gmail&logoColor=white" alt="Email"/>
   </a>
+  &nbsp;
   <a href="https://wa.me/923368855282?text=Hi%20Abdul%20Basir!" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&labelColor=0A0A0A&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
 </p>
 
+</div>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Available%20for%20Freelance%20%26%20Remote%20Opportunities-C8FF2E?style=flat-square&labelColor=141414" alt="Availability"/>
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+## `>_` About Me
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+```ts
+// abdulBasir.ts
+export const developer = {
+  name: "Abdul Basir",
+  aka: "Abdul Basir Dev",
+  role: "Full-Stack & AI Developer",
+  stacks: ["MERN", "PERN (PostgreSQL)", "Next.js", "React Native"],
+  aiFocus: ["Generative AI", "RAG", "LLM APIs", "AI Agents", "LangGraph.js"],
+  available: true,
+  portfolio: "https://abdulbasir-portfolio.vercel.app/",
+};
+```
+
+</td>
+    <td width="50%" valign="top">
+      <p>
+        I'm <strong>Abdul Basir</strong> (also known as <strong>Abdul Basir Dev</strong>), a <strong>Full-Stack &amp; AI Developer</strong> focused on turning ideas into practical, scalable digital products across <strong>web</strong>, <strong>mobile</strong>, and <strong>AI</strong>.
+      </p>
+      <p><strong>What I Build</strong></p>
+      <ul>
+        <li><strong>Web &amp; Mobile Apps:</strong> Full-stack MERN, PERN (PostgreSQL), Next.js, and React Native products</li>
+        <li><strong>Generative AI &amp; RAG:</strong> Citation-backed document Q&amp;A and custom knowledge-base chatbots</li>
+        <li><strong>AI Agents &amp; LangGraph.js:</strong> Multi-step agentic workflows and intelligent automation</li>
+        <li><strong>Custom Software &amp; APIs:</strong> Role-based ERPs, SaaS MVPs, and scalable REST APIs</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <strong>ScopeSentry</strong> &nbsp;
+        <img src="https://img.shields.io/badge/WEB-C8FF2E?style=flat-square&labelColor=0A0A0A" alt="Web"/>
+      </p>
+      <p>AI construction scope verification platform comparing original and revised contracts to catch costly changes early.</p>
+      <ul>
+        <li>AI investigations with source citations</li>
+        <li>Exact decimal cost calculations</li>
+        <li>Downloadable PDF audit reports</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Node.js-141414?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
+        <img src="https://img.shields.io/badge/MongoDB-141414?style=flat-square&logo=mongodb&logoColor=4EA94B" alt="MongoDB"/>
+      </p>
+      <p>
+        <a href="https://scopesentry-psi.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-C8FF2E?style=flat-square&labelColor=141414&logo=vercel&logoColor=C8FF2E" alt="Live Demo"/></a>
+        <a href="https://github.com/abdulbasir21/MERN-Stack/tree/main/ScopeSentry" target="_blank"><img src="https://img.shields.io/badge/Source_Code-141414?style=flat-square&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <strong>CrewDesk</strong> &nbsp;
+        <img src="https://img.shields.io/badge/WEB-C8FF2E?style=flat-square&labelColor=0A0A0A" alt="Web"/>
+      </p>
+      <p>Agency operations &amp; ERP management system unifying projects, staff, finances, and assets in one workspace.</p>
+      <ul>
+        <li>Six role-based dashboards</li>
+        <li>Attendance and leave approvals</li>
+        <li>Exact invoicing with audit log</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Node.js-141414?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
+        <img src="https://img.shields.io/badge/Prisma-141414?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-141414?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+      </p>
+      <p>
+        <a href="https://client-blond-ten-23.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-C8FF2E?style=flat-square&labelColor=141414&logo=vercel&logoColor=C8FF2E" alt="Live Demo"/></a>
+        <a href="https://github.com/abdulbasir21/MERN-Stack/tree/main/CrewDesk" target="_blank"><img src="https://img.shields.io/badge/Source_Code-141414?style=flat-square&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <strong>QuotePilot</strong> &nbsp;
+        <img src="https://img.shields.io/badge/WEB-C8FF2E?style=flat-square&labelColor=0A0A0A" alt="Web"/>
+      </p>
+      <p>Service marketplace &amp; quotation management platform where clients request quotes from vetted service firms.</p>
+      <ul>
+        <li>AI validation of project briefs</li>
+        <li>Versioned quotation slips</li>
+        <li>Real-time inquiry chat</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-141414?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+        <img src="https://img.shields.io/badge/Express-141414?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+        <img src="https://img.shields.io/badge/MongoDB-141414?style=flat-square&logo=mongodb&logoColor=4EA94B" alt="MongoDB"/>
+        <img src="https://img.shields.io/badge/Gemini-141414?style=flat-square&logo=googlegemini&logoColor=C8FF2E" alt="Gemini"/>
+      </p>
+      <p>
+        <a href="https://quotepilot-green.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-C8FF2E?style=flat-square&labelColor=141414&logo=vercel&logoColor=C8FF2E" alt="Live Demo"/></a>
+        <a href="https://github.com/abdulbasir21/MERN-Stack/tree/main/QuotePilot" target="_blank"><img src="https://img.shields.io/badge/Source_Code-141414?style=flat-square&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <strong>InterviewPilot</strong> &nbsp;
+        <img src="https://img.shields.io/badge/WEB-C8FF2E?style=flat-square&labelColor=0A0A0A" alt="Web"/>
+      </p>
+      <p>Voice-first AI mock interview platform for realistic spoken practice with a 3D AI recruiter and structured feedback.</p>
+      <ul>
+        <li>Questions from resume &amp; job post</li>
+        <li>STAR evaluation scorecards</li>
+        <li>Progress tracking across sessions</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-141414?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+        <img src="https://img.shields.io/badge/Node.js-141414?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-141414?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Gemini-141414?style=flat-square&logo=googlegemini&logoColor=C8FF2E" alt="Gemini"/>
+      </p>
+      <p>
+        <a href="https://interviewpilot-two.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-C8FF2E?style=flat-square&labelColor=141414&logo=vercel&logoColor=C8FF2E" alt="Live Demo"/></a>
+        <a href="https://github.com/abdulbasir21/MERN-Stack/tree/main/InterviewPilot" target="_blank"><img src="https://img.shields.io/badge/Source_Code-141414?style=flat-square&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <strong>StockPilot AI</strong> &nbsp;
+        <img src="https://img.shields.io/badge/MOBILE-38BDF8?style=flat-square&labelColor=0A0A0A" alt="Mobile"/>
+      </p>
+      <p>Offline-first POS &amp; inventory mobile app built for shopkeepers to keep billing fast with or without internet.</p>
+      <ul>
+        <li>Works offline with automatic sync</li>
+        <li>PDF receipts and profit reports</li>
+        <li>Confirmation-gated AI assistant</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React_Native-141414?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
+        <img src="https://img.shields.io/badge/Expo-141414?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
+        <img src="https://img.shields.io/badge/SQLite-141414?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite"/>
+      </p>
+      <p>
+        <a href="https://github.com/abdulbasir21/React-Native/tree/main/STOCKPILOT%20AI" target="_blank"><img src="https://img.shields.io/badge/Source_Code-141414?style=flat-square&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <strong>SkillConnect</strong> &nbsp;
+        <img src="https://img.shields.io/badge/MOBILE-38BDF8?style=flat-square&labelColor=0A0A0A" alt="Mobile"/>
+      </p>
+      <p>Local technician marketplace mobile app connecting customers directly with verified nearby trade professionals.</p>
+      <ul>
+        <li>GPS discovery of nearby workers</li>
+        <li>AI assistant for trade matching</li>
+        <li>Real-time chat and booking</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React_Native-141414?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
+        <img src="https://img.shields.io/badge/Expo-141414?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
+      </p>
+      <p>
+        <a href="https://github.com/abdulbasir21/React-Native/tree/main/SKILLCONNECT" target="_blank"><img src="https://img.shields.io/badge/Source_Code-141414?style=flat-square&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+## Tech Stack
+
+<div align="center">
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,express,react,nodejs,nextjs,tailwind,git,github,postman,vercel&theme=dark" alt="Web &amp; Tools Tech Stack" />
+</p>
+
+<br/>
+
+<p>
+  <img src="https://img.shields.io/badge/PERN_Stack-141414?style=for-the-badge&labelColor=0A0A0A&logo=postgresql&logoColor=C8FF2E" alt="PERN Stack"/>
+  <img src="https://img.shields.io/badge/React_Native-141414?style=for-the-badge&labelColor=0A0A0A&logo=react&logoColor=61DAFB" alt="React Native"/>
+  <img src="https://img.shields.io/badge/Expo-141414?style=for-the-badge&labelColor=0A0A0A&logo=expo&logoColor=white" alt="Expo"/>
+  <img src="https://img.shields.io/badge/Generative_AI-141414?style=for-the-badge&labelColor=0A0A0A&logo=googlegemini&logoColor=C8FF2E" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/RAG-141414?style=for-the-badge&labelColor=0A0A0A&logoColor=C8FF2E" alt="RAG"/>
+  <img src="https://img.shields.io/badge/LLM_API_Integration-141414?style=for-the-badge&labelColor=0A0A0A&logoColor=C8FF2E" alt="LLM API Integration"/>
+  <img src="https://img.shields.io/badge/AI_Agents-141414?style=for-the-badge&labelColor=0A0A0A&logoColor=C8FF2E" alt="AI Agents"/>
+  <img src="https://img.shields.io/badge/LangGraph.js-141414?style=for-the-badge&labelColor=0A0A0A&logo=langchain&logoColor=C8FF2E" alt="LangGraph.js"/>
+  <img src="https://img.shields.io/badge/REST_APIs-141414?style=for-the-badge&labelColor=0A0A0A&logo=postman&logoColor=FF6C37" alt="REST APIs"/>
 </p>
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-## About Me
+## Experience & Credentials
 
-I'm **Abdul Basir** (also known as **Abdul Basir Dev**), a **Full-Stack & AI Developer** focused on building practical digital products across **web**, **mobile**, and **AI**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Experience</strong></p>
+      <p>
+        <strong>Backend Developer Intern</strong> — <em>Tech Avenue Private Limited</em><br/>
+        <sub>Remote, Islamabad &nbsp;·&nbsp; October 2026 – Present</sub>
+      </p>
+      <ul>
+        <li>Designed the ERD and PostgreSQL schema for a team-built Leave Management System.</li>
+        <li>Developing the Express.js backend and REST APIs with PostgreSQL alongside frontend and senior developers.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Express.js-141414?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-141414?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/REST_APIs-141414?style=flat-square&logo=postman&logoColor=FF6C37" alt="REST APIs"/>
+      </p>
+      <hr/>
+      <p>
+        <strong>MERN Stack Developer</strong> — <em>Internee.pk</em><br/>
+        <sub>Remote &nbsp;·&nbsp; June – August 2026</sub>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/MongoDB-141414?style=flat-square&logo=mongodb&logoColor=4EA94B" alt="MongoDB"/>
+        <img src="https://img.shields.io/badge/Express-141414?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+        <img src="https://img.shields.io/badge/React-141414?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Node.js-141414?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Education &amp; Certifications</strong></p>
+      <p>
+        <strong>Bachelor of Science in Computer Science</strong><br/>
+        <em>Abdul Wali Khan University, Mardan</em><br/>
+        <sub>2023 – 2027 &nbsp;·&nbsp; Pursuing</sub>
+      </p>
+      <hr/>
+      <p>
+        <strong>Meta Front-End Developer</strong> — Coursera<br/>
+        <a href="https://coursera.org/verify/CZ7MFRY261BJ" target="_blank">
+          <img src="https://img.shields.io/badge/Verify_Certificate-CZ7MFRY261BJ-C8FF2E?style=flat-square&labelColor=141414&logo=coursera&logoColor=0056D2" alt="Verify Meta Front-End Developer"/>
+        </a>
+      </p>
+      <p>
+        <strong>Meta Back-End Developer</strong> — Coursera<br/>
+        <a href="https://coursera.org/verify/MH3I7HMRWT1C" target="_blank">
+          <img src="https://img.shields.io/badge/Verify_Certificate-MH3I7HMRWT1C-C8FF2E?style=flat-square&labelColor=141414&logo=coursera&logoColor=0056D2" alt="Verify Meta Back-End Developer"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-- Building full-stack applications with **MERN & PERN (PostgreSQL)**, **Next.js**, and **React Native**
-- Designing practical AI systems with **Generative AI**, **RAG**, **LLM APIs**, **AI Agents**, and **LangGraph.js**
-- Helping startups and businesses launch MVPs, automate workflows, and integrate reliable AI capabilities
-- Explore my live portfolio & interactive AI assistant: **[abdulbasir-portfolio.vercel.app](https://abdulbasir-portfolio.vercel.app/)**
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
----
+## GitHub Activity
 
-## Featured Projects
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=abdulbasir21&theme=dark&background=0A0A0A&border=262626&stroke=262626&ring=C8FF2E&fire=C8FF2E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C8FF2E&sideLabels=A3A3A3&dates=737373&border_radius=12" alt="Abdul Basir GitHub Streak" />
+</div>
 
-| Project | Type | Summary | Stack | Links |
-| :--- | :--- | :--- | :--- | :--- |
-| **ScopeSentry** | Web | AI construction scope verification platform comparing original vs. revised contracts with cited audits & PDF reports. | React, Node.js, MongoDB | [Live](https://scopesentry-psi.vercel.app/) · [Code](https://github.com/abdulbasir21/MERN-Stack/tree/main/ScopeSentry) |
-| **CrewDesk** | Web | Agency operations & ERP system with 6 role-based dashboards, leave approvals, and exact invoicing with audit logs. | React, Node.js, Prisma, PostgreSQL | [Live](https://client-blond-ten-23.vercel.app/) · [Code](https://github.com/abdulbasir21/MERN-Stack/tree/main/CrewDesk) |
-| **QuotePilot** | Web | Service marketplace & quotation platform featuring AI brief checks, versioned quote slips, and real-time inquiry chat. | Next.js, Express, MongoDB, Gemini | [Live](https://quotepilot-green.vercel.app/) · [Code](https://github.com/abdulbasir21/MERN-Stack/tree/main/QuotePilot) |
-| **InterviewPilot** | Web | Voice-first AI mock interview platform with a 3D AI recruiter, resume-tailored questions, and STAR scorecards. | Next.js, Node.js, PostgreSQL, Gemini | [Live](https://interviewpilot-two.vercel.app/) · [Code](https://github.com/abdulbasir21/MERN-Stack/tree/main/InterviewPilot) |
-| **StockPilot AI** | Mobile | Offline-first POS & inventory app for shopkeepers with auto-sync, PDF receipts, and confirmation-gated AI assistant. | React Native, Expo, SQLite | [Code](https://github.com/abdulbasir21/React-Native/tree/main/STOCKPILOT%20AI) |
-| **SkillConnect** | Mobile | Local technician marketplace app with GPS discovery, AI trade-matching assistant, and real-time chat & booking. | React Native, Expo | [Code](https://github.com/abdulbasir21/React-Native/tree/main/SKILLCONNECT) |
+<br/>
 
----
-
-## Tech Stack
-
-**Web (MERN & PERN)**  
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![React.js](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![PERN Stack](https://img.shields.io/badge/PERN_Stack-141414?style=flat-square&logoColor=C8FF2E)
-
-**Mobile**  
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-
-**AI & Agents**  
-![Generative AI](https://img.shields.io/badge/Generative_AI-141414?style=flat-square&logo=googlegemini&logoColor=C8FF2E)
-![RAG](https://img.shields.io/badge/RAG-141414?style=flat-square&logoColor=C8FF2E)
-![LLM API Integration](https://img.shields.io/badge/LLM_API_Integration-141414?style=flat-square&logoColor=C8FF2E)
-![AI Agents](https://img.shields.io/badge/AI_Agents-141414?style=flat-square&logoColor=C8FF2E)
-![LangGraph.js](https://img.shields.io/badge/LangGraph.js-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-
-**Tools & Deployment**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Cloud Deployment](https://img.shields.io/badge/Cloud_Deployment-000000?style=flat-square&logo=vercel&logoColor=white)
-
----
-
-## Experience
-
-- **Backend Developer Intern** — *Tech Avenue Private Limited* (Remote, Islamabad · Oct 2026 – Present)
-  - Designed the ERD and PostgreSQL database schema for a team-built Leave Management System.
-  - Developing the Express.js backend and REST APIs with PostgreSQL in collaboration with frontend and senior developers.
-  - *Stack:* `Express.js`, `PostgreSQL`, `REST APIs`
-
-- **MERN Stack Developer** — *Internee.pk* (Remote · Jun – Aug 2026)
-  - *Stack:* `MongoDB`, `Express.js`, `React`, `Node.js`
-
----
-
-## Education & Certifications
-
-- **BS in Computer Science** — Abdul Wali Khan University, Mardan *(2023 – 2027, Pursuing)*
-- **Meta Front-End Developer** — Coursera ([Verify](https://coursera.org/verify/CZ7MFRY261BJ))
-- **Meta Back-End Developer** — Coursera ([Verify](https://coursera.org/verify/MH3I7HMRWT1C))
-
----
-
-## Services
-
-- **Web & Mobile App Development:** Full-stack web apps (MERN, PERN / PostgreSQL, Next.js) and cross-platform mobile apps (React Native)
-- **Generative AI & RAG Applications:** Document Q&A, knowledge-base chatbots, and LLM API integrations
-- **AI Integration & Agentic Workflows:** Workflow automation and AI agent systems with LangGraph.js
-- **Custom Software Solutions:** Tailored business tools, dashboards, ERPs, and REST APIs
+<div align="center">
+  <a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
+    <img src="./assets/footer-banner.svg" width="100%" alt="Let's build something together" />
+  </a>
+</div>
