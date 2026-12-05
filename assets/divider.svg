@@ -3,11 +3,26 @@
     <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0A0A0A" stop-opacity="0"/>
       <stop offset="22%" stop-color="#262626" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#C8FF2E" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#C8FF2E" stop-opacity="0.85"/>
       <stop offset="78%" stop-color="#262626" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8FF2E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C8FF2E" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#C8FF2E" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lineClip">
+      <rect x="0" y="7" width="1000" height="2"/>
+    </clipPath>
   </defs>
   <rect x="0" y="7.25" width="1000" height="1.5" fill="url(#divGrad)"/>
-  <polygon points="500,3 505,8 500,13 495,8" fill="#C8FF2E"/>
+  <g clip-path="url(#lineClip)">
+    <rect x="-180" y="7" width="180" height="2" fill="url(#pulseBeam)">
+      <animate attributeName="x" from="-180" to="1040" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <polygon points="500,3 505,8 500,13 495,8" fill="#C8FF2E">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/>
+  </polygon>
 </svg>

@@ -6,7 +6,13 @@
   <img src="./assets/hero-banner.svg" width="100%" alt="Abdul Basir (Abdul Basir Dev) — Full-Stack & AI Developer" />
 </a>
 
-<br/><br/>
+<br/>
+
+<a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=C8FF2E&center=true&vCenter=true&width=680&height=36&lines=Full-Stack+%26+AI+Developer;MERN+%26+PERN+(PostgreSQL)+Engineer;React+Native+Mobile+App+Developer;Generative+AI+%C2%B7+RAG+%C2%B7+AI+Agents+%C2%B7+LangGraph.js" alt="Typing roles" />
+</a>
+
+<br/>
 
 <p align="center">
   <a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
@@ -37,21 +43,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-
-```ts
-// abdulBasir.ts
-export const developer = {
-  name: "Abdul Basir",
-  aka: "Abdul Basir Dev",
-  role: "Full-Stack & AI Developer",
-  stacks: ["MERN", "PERN (PostgreSQL)", "Next.js", "React Native"],
-  aiFocus: ["Generative AI", "RAG", "LLM APIs", "AI Agents", "LangGraph.js"],
-  available: true,
-  portfolio: "https://abdulbasir-portfolio.vercel.app/",
-};
-```
-
-</td>
+      <img src="./assets/about-visual.svg" width="100%" alt="Abdul Basir — Full-Stack, Mobile &amp; AI Architecture" />
+    </td>
     <td width="50%" valign="top">
       <p>
         I'm <strong>Abdul Basir</strong> (also known as <strong>Abdul Basir Dev</strong>), a <strong>Full-Stack &amp; AI Developer</strong> focused on turning ideas into practical, scalable digital products across <strong>web</strong>, <strong>mobile</strong>, and <strong>AI</strong>.
