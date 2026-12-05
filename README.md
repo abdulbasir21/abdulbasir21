@@ -1,24 +1,16 @@
-<!-- SEO: Abdul Basir (Abdul Basir Dev) | Full-Stack & AI Developer | https://abdulbasir-portfolio.vercel.app/ -->
+<!-- SEO: Abdul Basir (Abdul Basir Dev) | Full-Stack & AI Developer -->
 
 <div align="center">
 
-<a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Abdul Basir (Abdul Basir Dev) — Full-Stack & AI Developer" />
-</a>
+<img src="./assets/hero-banner.svg" width="100%" alt="Abdul Basir (Abdul Basir Dev) — Full-Stack & AI Developer" />
 
 <br/>
 
-<a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=C8FF2E&center=true&vCenter=true&width=680&height=36&lines=Full-Stack+%26+AI+Developer;MERN+%26+PERN+(PostgreSQL)+Engineer;React+Native+Mobile+App+Developer;Generative+AI+%C2%B7+RAG+%C2%B7+AI+Agents+%C2%B7+LangGraph.js" alt="Typing roles" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=C8FF2E&center=true&vCenter=true&width=680&height=36&lines=Full-Stack+%26+AI+Developer;MERN+%26+PERN+(PostgreSQL)+Engineer;React+Native+Mobile+App+Developer;Generative+AI+%C2%B7+RAG+%C2%B7+AI+Agents+%C2%B7+LangGraph.js" alt="Typing roles" />
 
 <br/>
 
 <p align="center">
-  <a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Live_Site-C8FF2E?style=for-the-badge&labelColor=0A0A0A&logo=vercel&logoColor=C8FF2E" alt="Portfolio"/>
-  </a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/abdulbasir1/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0A0A0A&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -301,7 +293,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://abdulbasir-portfolio.vercel.app/" target="_blank">
+  <a href="mailto:abdulbasir4211@gmail.com" target="_blank">
     <img src="./assets/footer-banner.svg" width="100%" alt="Let's build something together" />
   </a>
 </div>
